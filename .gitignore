@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Pytest
+.pytest_cache/
+.tox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Test Results
+screenshots/
+test-results/
+allure-results/
+allure-report/
+report.html
+assets/
+
+# Logs
+*.log
+
+# Debug/Dump files
+window_dump*.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Appium
+node_modules/
+package-lock.json
+
+# APK (optional - remove if you want to track APK)
+# *.apk
+
+# Environment variables
+.env
+.env.local
